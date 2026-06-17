@@ -1,0 +1,52 @@
+[
+  {
+    "query": "What is the punishment for murder under Indian law?",
+    "expected_act": "Indian Penal Code",
+    "expected_section": "302"
+  },
+  {
+    "query": "What are the provisions for cheque dishonour or cheque bounce?",
+    "expected_act": "Negotiable Instruments Act",
+    "expected_section": "138"
+  },
+  {
+    "query": "What is the right to equality under the Constitution?",
+    "expected_act": "Constitution",
+    "expected_section": "14"
+  },
+  {
+    "query": "What are the GST refund provisions?",
+    "expected_act": "Central Goods and Services Tax Act",
+    "expected_section": "54"
+  },
+  {
+    "query": "What is the minimum wage fixation process?",
+    "expected_act": "Minimum Wages Act",
+    "expected_section": "3"
+  },
+  {
+    "query": "What is the punishment for culpable homicide?",
+    "expected_act": "Indian Penal Code",
+    "expected_section": "304"
+  },
+  {
+    "query": "What are the rights of an arrested person?",
+    "expected_act": "Code of Criminal Procedure",
+    "expected_section": "50"
+  },
+  {
+    "query": "What is the limitation period for filing a suit?",
+    "expected_act": "Limitation Act",
+    "expected_section": "3"
+  },
+  {
+    "query": "What are the provisions for anticipatory bail?",
+    "expected_act": "Code of Criminal Procedure",
+    "expected_section": "438"
+  },
+  {
+    "query": "What is the definition of a public servant?",
+    "expected_act": "Indian Penal Code",
+    "expected_section": "21"
+  }
+]

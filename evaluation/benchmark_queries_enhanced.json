@@ -1,0 +1,84 @@
+"""
+Legal retrieval benchmark test queries.
+
+These test queries verify:
+1. Section number extraction and exact matching
+2. Act title matching
+3. Definition/penalty/procedure intent
+4. Cross-act retrieval
+5. Multiple section references
+"""
+[
+    {
+        "query": "What is Section 138 of the Negotiable Instruments Act?",
+        "expected_act": "Negotiable Instruments Act",
+        "expected_section": "138",
+        "category": "direct_section_lookup"
+    },
+    {
+        "query": "Definition of abetment under IPC",
+        "expected_act": "Indian Penal Code",
+        "expected_section": "108",
+        "category": "definition_extraction"
+    },
+    {
+        "query": "Punishment for murder under Indian law",
+        "expected_act": "Indian Penal Code",
+        "expected_section": "302",
+        "category": "punishment_extraction"
+    },
+    {
+        "query": "What is the meaning of dishonour of cheque?",
+        "expected_act": "Negotiable Instruments Act",
+        "expected_section": "138",
+        "category": "semantic_definition"
+    },
+    {
+        "query": "Sec 302 IPC culpable homicide",
+        "expected_act": "Indian Penal Code",
+        "expected_section": "302",
+        "category": "abbreviated_form"
+    },
+    {
+        "query": "Bounced cheque law India",
+        "expected_act": "Negotiable Instruments Act",
+        "expected_section": "138",
+        "category": "semantic_common_term"
+    },
+    {
+        "query": "Criminal procedure and investigation",
+        "expected_act": "Code of Criminal Procedure",
+        "expected_section": "154",
+        "category": "act_based_retrieval"
+    },
+    {
+        "query": "Definition of theft in IPC",
+        "expected_act": "Indian Penal Code",
+        "expected_section": "378",
+        "category": "definition_criminal"
+    },
+    {
+        "query": "What happens if cheque bounces?",
+        "expected_act": "Negotiable Instruments Act",
+        "expected_section": "138",
+        "category": "natural_language"
+    },
+    {
+        "query": "Interpretation clause Negotiable Instruments",
+        "expected_act": "Negotiable Instruments Act",
+        "expected_section": "10",
+        "category": "interpretation_section"
+    },
+    {
+        "query": "Section 34 IPC common intention",
+        "expected_act": "Indian Penal Code",
+        "expected_section": "34",
+        "category": "direct_section_lookup"
+    },
+    {
+        "query": "Meaning of conspiracy",
+        "expected_act": "Indian Penal Code",
+        "expected_section": "120A",
+        "category": "definition_extraction"
+    }
+]
